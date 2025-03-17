@@ -1,5 +1,3 @@
-# FilterSearchTrait
-
 A `FilterSearchTrait` é uma trait que adiciona funcionalidades de busca a um modelo no Laravel. Ela permite que você adicione filtros de busca com base em parâmetros de requisição.
 
 Ela identifica quando está sendo chamada dentro de um comando e habilita automaticamente os parâmetros para a requisição `search`.
