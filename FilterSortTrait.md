@@ -1,5 +1,3 @@
-# FilterSortTrait
-
 A `FilterSortTrait` é uma trait que adiciona funcionalidades de ordenação a um modelo no Laravel. Ela permite que você adicione filtros de ordenação com base em parâmetros de requisição.
 
 Ela identifica quando está sendo chamada dentro de um comando e habilita automaticamente os parâmetros para a requisição `sort_by` e `sort`.
