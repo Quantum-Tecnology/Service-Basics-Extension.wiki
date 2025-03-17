@@ -12,6 +12,6 @@
 
 ---
 
-Follow us on [Twitter](https://twitter.com) | [Facebook](https://facebook.com)
+Follow us on [GitHub](https://github.com/GustavoSantarosa) | [Facebook](https://web.facebook.com/akBolota/)
 
 ---
