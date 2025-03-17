@@ -1,6 +1,6 @@
 ---
 
-© 2023 Gustavo Santarosa. All rights reserved.
+© 2025 Gustavo Santarosa. All rights reserved.
 
 [Home](./home.md) | [About](./about.md) | [Contact](./contact.md)
 
